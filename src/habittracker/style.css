@@ -1,0 +1,340 @@
+/* ============================================
+   Habit Tracker – Modern UI
+   CSS 217 Final Project
+   ============================================ */
+.type-badge {
+    -fx-background-color: #EEF2FF;
+    -fx-text-fill: #4F46E5;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-padding: 4 10 4 10;
+    -fx-background-radius: 14;
+    -fx-border-radius: 14;
+    -fx-max-width: fit-content;
+}
+/* ---------- ROOT ---------- */
+
+.root {
+    -fx-font-family: "Inter", "Segoe UI", "Arial";
+    -fx-background-color: #f4f6f8;
+
+    /* Color system */
+    -fx-primary: #4f46e5;
+    -fx-primary-dark: #4338ca;
+    -fx-success: #16a34a;
+    -fx-danger: #dc2626;
+    -fx-warning: #f59e0b;
+    -fx-text-main: #0f172a;
+    -fx-text-muted: #64748b;
+    -fx-card-bg: #ffffff;
+    -fx-border-soft: #e5e7eb;
+}
+
+/* ---------- BACKGROUND ---------- */
+
+.main-background {
+    -fx-background-color: #f4f6f8;
+}
+
+/* ---------- HEADER ---------- */
+
+.header-container {
+    -fx-alignment: center;
+    -fx-padding: 10 0 25 0;
+}
+
+.main-title {
+    -fx-font-size: 34px;
+    -fx-font-weight: 800;
+    -fx-text-fill: -fx-text-main;
+}
+
+.subtitle {
+    -fx-font-size: 14px;
+    -fx-text-fill: -fx-text-muted;
+}
+
+/* ---------- HABIT CARD ---------- */
+
+.habit-card {
+    -fx-background-color: white;
+    -fx-background-radius: 16;
+    -fx-padding: 20;
+    -fx-border-radius: 16;
+    -fx-border-color: transparent;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.06), 20, 0, 0, 6);
+}
+
+.habit-card:hover {
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.08), 18, 0, 0, 6);
+}
+
+/* ---------- TEXT ---------- */
+
+.habit-name {
+    -fx-font-size: 18px;
+    -fx-font-weight: 700;
+    -fx-text-fill: -fx-text-main;
+}
+
+.habit-type {
+    -fx-font-size: 12px;
+    -fx-text-fill: -fx-text-muted;
+}
+
+.habit-description {
+    -fx-font-size: 13px;
+    -fx-text-fill: #334155;
+    -fx-wrap-text: true;
+}
+
+/* ---------- STATUS ---------- */
+
+.status-completed {
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -fx-success;
+}
+
+.status-pending {
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -fx-warning;
+}
+
+/* ---------- BUTTONS ---------- */
+
+.button {
+    -fx-background-radius: 10;
+    -fx-cursor: hand;
+    -fx-font-weight: 600;
+    -fx-border-width: 0;
+}
+
+/* Primary */
+.primary-button,
+.large-primary-button {
+    -fx-background-color: -fx-primary;
+    -fx-text-fill: white;
+    -fx-padding: 10 22;
+}
+
+.primary-button:hover,
+.large-primary-button:hover {
+    -fx-background-color: -fx-primary-dark;
+}
+
+/* Success */
+.success-button {
+    -fx-background-color: -fx-success;
+    -fx-text-fill: white;
+    -fx-padding: 8 18;
+}
+
+.success-button:hover {
+    -fx-background-color: #15803d;
+}
+
+/* Secondary */
+.secondary-button {
+    -fx-background-color: #e5e7eb;
+    -fx-text-fill: #0f172a;
+    -fx-padding: 8 18;
+}
+
+.secondary-button:hover {
+    -fx-background-color: #d1d5db;
+}
+
+/* Danger */
+.danger-button {
+    -fx-background-color: -fx-danger;
+    -fx-text-fill: white;
+    -fx-padding: 8 18;
+}
+
+.danger-button:hover {
+    -fx-background-color: #b91c1c;
+}
+
+/* Stats */
+.stats-button {
+    -fx-background-color: #0ea5e9;
+    -fx-text-fill: white;
+    -fx-padding: 10 22;
+}
+
+.stats-button:hover {
+    -fx-background-color: #0284c7;
+}
+
+/* ---------- FORM ---------- */
+
+.text-field,
+.combo-box {
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-padding: 10 12;
+    -fx-background-color: white;
+    -fx-border-color: -fx-border-soft;
+    -fx-font-size: 14px;
+}
+
+.text-field:focused,
+.combo-box:focused {
+    -fx-border-color: -fx-primary;
+    -fx-border-width: 2;
+}
+
+/* Labels */
+.form-label {
+    -fx-font-size: 13px;
+    -fx-font-weight: 600;
+    -fx-text-fill: -fx-text-main;
+}
+
+/* ---------- CHECKBOX ---------- */
+
+.check-box {
+    -fx-font-size: 14px;
+    -fx-text-fill: -fx-text-main;
+}
+
+/* ---------- SCROLL ---------- */
+
+.scroll-pane {
+    -fx-background-color: transparent;
+}
+
+.scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
+
+/* ---------- CONTAINERS ---------- */
+
+.controls-container {
+    -fx-alignment: center;
+    -fx-spacing: 16;
+    -fx-padding: 22 0 0 0;
+}
+
+.habit-list-container {
+    -fx-spacing: 16;
+    -fx-padding: 20;
+}
+
+.actions-container {
+    -fx-alignment: center;
+    -fx-spacing: 10;
+}
+
+/* ---------- DIALOG ---------- */
+
+.dialog-container {
+    -fx-background-color: white;
+    -fx-background-radius: 14;
+    -fx-padding: 20;
+}
+
+/* ===== Statistics Window ===== */
+
+.stats-window {
+    -fx-background-color: #f9fafb;
+    -fx-padding: 25;
+    -fx-spacing: 20;
+}
+
+/* Title */
+.stats-title {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2c3e50;
+}
+
+/* Cards container */
+.stats-cards {
+    -fx-spacing: 15;
+}
+
+/* Small stat card */
+.stat-card {
+    -fx-background-color: white;
+    -fx-padding: 15;
+    -fx-background-radius: 12;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.08), 10, 0, 0, 4);
+}
+
+.stat-label {
+    -fx-font-size: 13px;
+    -fx-text-fill: #7f8c8d;
+}
+
+.stat-value {
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2c3e50;
+}
+
+/* Highlight card */
+.stat-highlight {
+    -fx-background-color: linear-gradient(to right, #4facfe, #00f2fe);
+    -fx-padding: 20;
+    -fx-background-radius: 14;
+}
+
+.stat-highlight .stat-label {
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+}
+
+.stat-highlight .stat-value {
+    -fx-text-fill: white;
+    -fx-font-size: 36px;
+}
+
+/* Buttons */
+.stats-buttons {
+    -fx-spacing: 15;
+    -fx-alignment: center-right;
+}
+
+/* ===== Habit Card UX improvements ===== */
+
+.habit-card {
+    -fx-spacing: 14;
+    -fx-padding: 20;
+}
+
+.habit-card:hover {
+    -fx-translate-y: -2;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.12), 20, 0, 0, 6);
+}
+
+/* Status badge */
+.status-completed,
+.status-pending {
+    -fx-background-radius: 999;
+    -fx-padding: 4 10;
+    -fx-font-size: 11px;
+}
+
+/* Actions buttons softer */
+.actions-container .button {
+    -fx-min-width: 110;
+    -fx-opacity: 0.95;
+}
+
+.actions-container .button:hover {
+    -fx-opacity: 1;
+}
+
+/* Description softer */
+.habit-description {
+    -fx-text-fill: #475569;
+    -fx-line-spacing: 2px;
+}
+
+
+
+
+
